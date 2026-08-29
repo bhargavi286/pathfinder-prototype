@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PathFinder AI - Personalized Learning Path Recommender</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+    <div class="bg-grid"></div>
+
+    <div id="onboarding-screen" class="screen active">
+        <div class="onboarding-card glass-panel animate-fade-in">
+            <div class="college-logo">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <span>KKR & KSR Institute of Technology and Sciences</span>
+            </div>
+            <div class="brand-header">
+                <h1 class="gradient-text">PathFinder AI</h1>
+                <p>Personalized Learning Path Recommender</p>
+            </div>
+            <form id="onboarding-form">
+                <div class="form-group">
+                    <label for="goal-input"><i class="fa-solid fa-bullseye icon-prefix"></i> Goal Description</label>
+                    <textarea id="goal-input" placeholder="e.g., I want to become a full stack developer, learn how to build secure REST APIs in Node.js, and host them on AWS." required></textarea>
+                </div>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="level-select"><i class="fa-solid fa-sliders icon-prefix"></i> Level</label>
+                        <select id="level-select">
+                            <option value="Beginner">Beginner</option>
+                            <option value="Intermediate" selected>Intermediate</option>
+                            <option value="Advanced">Advanced</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="commitment-select"><i class="fa-solid fa-clock icon-prefix"></i> Weekly Study Hours</label>
+                        <select id="commitment-select">
+                            <option value="3-5">3-5 hours/week</option>
+                            <option value="6-10" selected>6-10 hours/week</option>
+                            <option value="12+">12+ hours/week</option>
+                        </select>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary btn-glow">Generate Path</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="dashboard-screen" class="screen">
+        <div class="dashboard-container">
+            <aside class="sidebar glass-panel">
+                <div class="sidebar-header">
+                    <span class="gradient-text">PathFinder AI</span>
+                </div>
+                <div class="profile-card">
+                    <h3 id="profile-name">Student Learner</h3>
+                    <p id="profile-level-badge">Intermediate</p>
+                    <div class="profile-goal-summary" id="profile-goal-text"></div>
+                    <button class="btn btn-secondary btn-sm" id="btn-edit-profile">Edit Profile</button>
+                </div>
+                <div class="progress-section">
+                    <div class="radial-progress-container">
+                        <svg class="radial-progress" viewBox="0 0 100 100">
+                            <circle class="radial-bg" cx="50" cy="50" r="40"></circle>
+                            <circle class="radial-bar" id="overall-progress-bar" cx="50" cy="50" r="40" stroke-dasharray="251.2" stroke-dashoffset="251.2"></circle>
+                        </svg>
+                        <div class="radial-text" id="overall-progress-pct">0%</div>
+                    </div>
+                    <div class="progress-stats">
+                        <div class="p-stat"><span class="p-val" id="stat-completed-count">0/0</span><span class="p-lbl">Completed</span></div>
+                        <div class="p-stat"><span class="p-val" id="stat-total-hours">0h</span><span class="p-lbl">Total Time</span></div>
+                    </div>
+                </div>
+                <div class="skills-tracker">
+                    <h4>Target Skill Coverage</h4>
+                    <div id="skills-list" class="skills-list"></div>
+                </div>
+            </aside>
+
+            <main class="main-content">
+                <header class="dashboard-header glass-panel">
+                    <div class="welcome-section">
+                        <h1>Your Personalized Dashboard</h1>
+                    </div>
+                    <button class="btn btn-secondary" id="btn-export-json">Export Path</button>
+                </header>
+                <section class="roadmap-section glass-panel">
+                    <div class="timeline-container" id="timeline-container"></div>
+                </section>
+            </main>
+
+            <aside class="chat-container glass-panel">
+                <div class="chat-header">
+                    <h3>AI Learning Assistant</h3>
+                </div>
+                <div class="chat-messages" id="chat-messages"></div>
+                <div class="chat-input-area">
+                    <input type="text" id="chat-input" placeholder="Ask details or customize your path...">
+                    <button id="chat-send-btn" class="btn-send"><i class="fa-solid fa-paper-plane"></i></button>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <div id="course-modal" class="modal-overlay">
+        <div class="modal-card glass-panel">
+            <div class="modal-header">
+                <h2 id="modal-course-title"></h2>
+                <button class="modal-close" id="modal-close-btn">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p id="modal-course-description"></p>
+                <div class="capstone-project-box">
+                    <h4 id="modal-project-title"></h4>
+                    <p id="modal-project-description"></p>
+                </div>
+                <div id="modal-course-reviews"></div>
+                <button class="btn btn-primary btn-sm" id="modal-mark-complete-btn">Mark as Completed</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="toast" class="toast">Updated path!</div>
+    <script src="app.js"></script>
+</body>
+</html>

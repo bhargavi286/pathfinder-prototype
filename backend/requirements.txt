@@ -1,0 +1,6 @@
+flask
+numpy
+scikit-learn
+pandas
+# optional, only needed if USE_EMBEDDINGS=1
+# sentence-transformers

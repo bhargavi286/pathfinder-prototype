@@ -1,0 +1,178 @@
+[
+  {
+    "title": "Python for Absolute Beginners",
+    "category": "Backend Development",
+    "difficulty": "Beginner",
+    "duration": "4 weeks (2-4 hours/week)",
+    "description": "Master the core principles of Python for Absolute Beginners. This course covers foundational concepts, architectural patterns, practical applications, and best practices.",
+    "skills": ["Core Python principles", "Debugging & testing", "Real-world application deployment"],
+    "prerequisites": [],
+    "project": {"title": "Python for Absolute Beginners Capstone", "description": "Design and develop a complete, production-ready system utilizing Python for Absolute Beginners to solve a real-world problem."},
+    "reviews": ["Great intro course, very clear explanations.", "Loved the hands-on exercises."]
+  },
+  {
+    "title": "JavaScript Fundamentals",
+    "category": "Frontend Development",
+    "difficulty": "Beginner",
+    "duration": "4 weeks (2-4 hours/week)",
+    "description": "Master the core principles of JavaScript Fundamentals. This course covers foundational concepts, architectural patterns, practical applications, and best practices.",
+    "skills": ["Component state architecture", "Responsive layout design", "DOM manipulation", "Performance optimization"],
+    "prerequisites": [],
+    "project": {"title": "JavaScript Fundamentals Capstone", "description": "Design and develop a complete, production-ready system utilizing JavaScript Fundamentals to solve a real-world problem."},
+    "reviews": ["Solid foundation for web dev.", "Well paced for beginners."]
+  },
+  {
+    "title": "Git and GitHub Mastery",
+    "category": "DevOps & Cloud",
+    "difficulty": "Beginner",
+    "duration": "4 weeks (2-4 hours/week)",
+    "description": "Master the core principles of Git and GitHub Mastery. This course covers foundational concepts, architectural patterns, practical applications, and best practices.",
+    "skills": ["Container orchestration", "Infrastructure as Code", "Continuous Integration pipelines", "Cloud services configuration"],
+    "prerequisites": [],
+    "project": {"title": "Git and GitHub Mastery Capstone", "description": "Design and develop a complete, production-ready system utilizing Git and GitHub Mastery to solve a real-world problem."},
+    "reviews": ["Finally understand branching!", "Practical and to the point."]
+  },
+  {
+    "title": "SQL for Beginners",
+    "category": "Databases & Data Engineering",
+    "difficulty": "Beginner",
+    "duration": "4 weeks (2-4 hours/week)",
+    "description": "Master the core principles of SQL for Beginners. This course covers foundational concepts, architectural patterns, practical applications, and best practices.",
+    "skills": ["Data modeling & schema design", "SQL optimization", "Pipeline orchestration (ETL)", "High-throughput stream querying"],
+    "prerequisites": [],
+    "project": {"title": "SQL for Beginners Capstone", "description": "Design and develop a complete, production-ready system utilizing SQL for Beginners to solve a real-world problem."},
+    "reviews": ["Clear queries, good examples.", "Great for interview prep."]
+  },
+  {
+    "title": "React.js Development",
+    "category": "Frontend Development",
+    "difficulty": "Intermediate",
+    "duration": "6 weeks (4-6 hours/week)",
+    "description": "Master the core principles of React.js Development. This course covers foundational concepts, architectural patterns, practical applications, and best practices.",
+    "skills": ["Component state architecture", "Responsive layout design", "DOM manipulation", "Performance optimization"],
+    "prerequisites": ["JavaScript Fundamentals"],
+    "project": {"title": "Dynamic E-Commerce Dashboard", "description": "Build a responsive React application with state management, product filtering, and a live shopping cart interface."},
+    "reviews": ["Best React course I've taken.", "Hooks section was excellent."]
+  },
+  {
+    "title": "Node.js Backend Development",
+    "category": "Backend Development",
+    "difficulty": "Intermediate",
+    "duration": "6 weeks (4-6 hours/week)",
+    "description": "Master the core principles of Node.js Backend Development. This course covers foundational concepts, architectural patterns, practical applications, and best practices.",
+    "skills": ["REST/GraphQL API design", "Server architecture", "Database integration", "Authentication & Security"],
+    "prerequisites": ["JavaScript Fundamentals"],
+    "project": {"title": "RESTful Collaboration Hub API", "description": "Develop a secure web API supporting user authentication (JWT) and role-based access control."},
+    "reviews": ["Great coverage of Express.", "Well structured modules."]
+  },
+  {
+    "title": "Flask API Development",
+    "category": "Backend Development",
+    "difficulty": "Intermediate",
+    "duration": "6 weeks (4-6 hours/week)",
+    "description": "Master the core principles of Flask API Development. This course covers foundational concepts, architectural patterns, practical applications, and best practices.",
+    "skills": ["REST/GraphQL API design", "Server architecture", "Database integration", "Authentication & Security"],
+    "prerequisites": ["Python for Absolute Beginners"],
+    "project": {"title": "RESTful Collaboration Hub API", "description": "Develop a secure web API supporting user authentication (JWT) and role-based access control."},
+    "reviews": ["Straightforward and practical.", "Good real-world examples."]
+  },
+  {
+    "title": "AWS Cloud Practitioner",
+    "category": "DevOps & Cloud",
+    "difficulty": "Intermediate",
+    "duration": "6 weeks (4-6 hours/week)",
+    "description": "Master the core principles of AWS Cloud Practitioner. This course covers foundational concepts, architectural patterns, practical applications, and best practices.",
+    "skills": ["Container orchestration", "Infrastructure as Code", "Continuous Integration pipelines", "Cloud services configuration"],
+    "prerequisites": [],
+    "project": {"title": "AWS Cloud Practitioner Capstone", "description": "Design and develop a complete, production-ready system utilizing AWS Cloud Practitioner to solve a real-world problem."},
+    "reviews": ["Good exam prep too.", "Covers all the essentials."]
+  },
+  {
+    "title": "AWS Solutions Architect",
+    "category": "DevOps & Cloud",
+    "difficulty": "Advanced",
+    "duration": "8 weeks (6-8 hours/week)",
+    "description": "Master the core principles of AWS Solutions Architect. This course covers foundational concepts, architectural patterns, practical applications, and best practices.",
+    "skills": ["Container orchestration", "Infrastructure as Code", "Continuous Integration pipelines", "Cloud services configuration"],
+    "prerequisites": ["AWS Cloud Practitioner"],
+    "project": {"title": "AWS Solutions Architect Capstone", "description": "Design and develop a complete, production-ready system utilizing AWS Solutions Architect to solve a real-world problem."},
+    "reviews": ["Challenging but rewarding.", "Deep architectural insight."]
+  },
+  {
+    "title": "Python for Data Science",
+    "category": "Data Science & Analytics",
+    "difficulty": "Beginner",
+    "duration": "4 weeks (2-4 hours/week)",
+    "description": "Master the core principles of Python for Data Science. This course covers foundational concepts, architectural patterns, practical applications, and best practices.",
+    "skills": ["Core Python principles", "Debugging & testing", "Real-world application deployment"],
+    "prerequisites": [],
+    "project": {"title": "Python for Data Science Capstone", "description": "Design and develop a complete, production-ready system utilizing Python for Data Science to solve a real-world problem."},
+    "reviews": ["Excellent bridge from basics to data work.", "Loved the pandas intro."]
+  },
+  {
+    "title": "Machine Learning Fundamentals",
+    "category": "Machine Learning & AI",
+    "difficulty": "Intermediate",
+    "duration": "6 weeks (4-6 hours/week)",
+    "description": "Master the core principles of Machine Learning Fundamentals. This course covers foundational concepts, architectural patterns, practical applications, and best practices.",
+    "skills": ["Model training & validation", "Feature processing", "Deep neural network tuning", "Evaluation metrics analysis"],
+    "prerequisites": ["Python for Data Science"],
+    "project": {"title": "Machine Learning Fundamentals Capstone", "description": "Design and develop a complete, production-ready system utilizing Machine Learning Fundamentals to solve a real-world problem."},
+    "reviews": ["Clear math intuition.", "Perfect stepping stone to deep learning."]
+  },
+  {
+    "title": "Deep Learning with PyTorch",
+    "category": "Machine Learning & AI",
+    "difficulty": "Advanced",
+    "duration": "8 weeks (6-8 hours/week)",
+    "description": "Master the core principles of Deep Learning with PyTorch. This course covers foundational concepts, architectural patterns, practical applications, and best practices.",
+    "skills": ["Model training & validation", "Feature processing", "Deep neural network tuning", "Evaluation metrics analysis"],
+    "prerequisites": ["Machine Learning Fundamentals"],
+    "project": {"title": "Image Classification Service", "description": "Train a deep convolutional neural network, optimize hyperparameters, and deploy it as an API endpoint."},
+    "reviews": ["Best PyTorch course out there.", "Project was a great portfolio piece."]
+  },
+  {
+    "title": "Docker and Containerization",
+    "category": "DevOps & Cloud",
+    "difficulty": "Intermediate",
+    "duration": "6 weeks (4-6 hours/week)",
+    "description": "Master the core principles of Docker and Containerization. This course covers foundational concepts, architectural patterns, practical applications, and best practices.",
+    "skills": ["Container orchestration", "Infrastructure as Code", "Continuous Integration pipelines", "Cloud services configuration"],
+    "prerequisites": [],
+    "project": {"title": "Docker and Containerization Capstone", "description": "Design and develop a complete, production-ready system utilizing Docker and Containerization to solve a real-world problem."},
+    "reviews": ["Made containers finally click.", "Great practical labs."]
+  },
+  {
+    "title": "DevOps Practices and Tools",
+    "category": "DevOps & Cloud",
+    "difficulty": "Advanced",
+    "duration": "8 weeks (6-8 hours/week)",
+    "description": "Master the core principles of DevOps Practices and Tools. This course covers foundational concepts, architectural patterns, practical applications, and best practices.",
+    "skills": ["Container orchestration", "Infrastructure as Code", "Continuous Integration pipelines", "Cloud services configuration"],
+    "prerequisites": ["CI CD Pipeline Setup", "Linux Command Line Essentials"],
+    "project": {"title": "DevOps Practices and Tools Capstone", "description": "Design and develop a complete, production-ready system utilizing DevOps Practices and Tools to solve a real-world problem."},
+    "reviews": ["Ties everything together well.", "Real pipeline experience."]
+  },
+  {
+    "title": "CI CD Pipeline Setup",
+    "category": "DevOps & Cloud",
+    "difficulty": "Intermediate",
+    "duration": "6 weeks (4-6 hours/week)",
+    "description": "Master the core principles of CI CD Pipeline Setup. This course covers foundational concepts, architectural patterns, practical applications, and best practices.",
+    "skills": ["Container orchestration", "Infrastructure as Code", "Continuous Integration pipelines", "Cloud services configuration"],
+    "prerequisites": ["Git and GitHub Mastery", "Docker and Containerization"],
+    "project": {"title": "CI CD Pipeline Setup Capstone", "description": "Design and develop a complete, production-ready system utilizing CI CD Pipeline Setup to solve a real-world problem."},
+    "reviews": ["Learned GitHub Actions properly.", "Good automated testing coverage."]
+  },
+  {
+    "title": "Linux Command Line Essentials",
+    "category": "DevOps & Cloud",
+    "difficulty": "Beginner",
+    "duration": "4 weeks (2-4 hours/week)",
+    "description": "Master the core principles of Linux Command Line Essentials. This course covers foundational concepts, architectural patterns, practical applications, and best practices.",
+    "skills": ["Container orchestration", "Infrastructure as Code", "Continuous Integration pipelines", "Cloud services configuration"],
+    "prerequisites": [],
+    "project": {"title": "Linux Command Line Essentials Capstone", "description": "Design and develop a complete, production-ready system utilizing Linux Command Line Essentials to solve a real-world problem."},
+    "reviews": ["Very practical shell exercises.", "Good reference material."]
+  }
+]
