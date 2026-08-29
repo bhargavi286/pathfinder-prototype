@@ -1,4 +1,4 @@
-const API_URL = 'http://localhost:5000';
+const API_URL = 'https://pathfinder-ai-backend-rby4.onrender.com';
 
 let state = {
     profile: null,
